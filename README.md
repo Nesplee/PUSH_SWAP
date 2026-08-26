@@ -18,10 +18,10 @@
     <img src="https://img.shields.io/badge/-Build%20%26%20Usage-2b3137?style=flat-square" alt="Build & Usage" />
     <img src="https://img.shields.io/badge/-Design%20Notes-2b3137?style=flat-square" alt="Design Notes" />
     <img src="https://img.shields.io/badge/-Sketches-2b3137?style=flat-square" alt="Sketches" />
-    <img src="https://img.shields.io/badge/-Algorithm%20in%20Action-2b3137?style=flat-square" alt="Algorithm in Action" />
     <img src="https://img.shields.io/badge/-Project%20Structure-2b3137?style=flat-square" alt="Project Structure" />
     <img src="https://img.shields.io/badge/-Function%20Reference-2b3137?style=flat-square" alt="Function Reference" />
     <img src="https://img.shields.io/badge/-Benchmark-2b3137?style=flat-square" alt="Benchmark" />
+    <img src="https://img.shields.io/badge/-Algorithm%20in%20Action-2b3137?style=flat-square" alt="Algorithm in Action" />
     <img src="https://img.shields.io/badge/-Result-2b3137?style=flat-square" alt="Result" />
   </p>
 </div>
@@ -107,15 +107,6 @@ result is worth printing.
 
 <div align="center">
   <img src=".assets/push_swap.png" alt="push_swap architecture sketch" width="100%" />
-</div>
-
-<img src=".assets/divider.png" width="100%" alt="" />
-
-<a name="algorithm-in-action"></a>
-<h2 align="center">Algorithm in Action</h2>
-
-<div align="center">
-  <img src=".assets/animation_push_swap.gif" alt="push_swap sorting animation" width="640px" />
 </div>
 
 <img src=".assets/divider.png" width="100%" alt="" />
@@ -231,6 +222,15 @@ PUSH_SWAP/
 | 100 | 660 | 630 | 690 |
 | 500 | 5480 | 5220 | 5700 |
 
+</div>
+
+<img src=".assets/divider.png" width="100%" alt="" />
+
+<a name="algorithm-in-action"></a>
+<h2 align="center">Algorithm in Action</h2>
+
+<div align="center">
+  <img src=".assets/animation_push_swap.gif" alt="push_swap sorting animation" width="640px" />
 </div>
 
 <img src=".assets/divider.png" width="100%" alt="" />
